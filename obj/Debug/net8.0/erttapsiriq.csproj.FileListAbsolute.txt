@@ -1,0 +1,14 @@
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\bin\Debug\net8.0\erttapsiriq.exe
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\bin\Debug\net8.0\erttapsiriq.deps.json
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\bin\Debug\net8.0\erttapsiriq.runtimeconfig.json
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\bin\Debug\net8.0\erttapsiriq.dll
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\bin\Debug\net8.0\erttapsiriq.pdb
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\obj\Debug\net8.0\erttapsiriq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\obj\Debug\net8.0\erttapsiriq.AssemblyInfoInputs.cache
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\obj\Debug\net8.0\erttapsiriq.AssemblyInfo.cs
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\obj\Debug\net8.0\erttapsiriq.csproj.CoreCompileInputs.cache
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\obj\Debug\net8.0\erttapsiriq.dll
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\obj\Debug\net8.0\refint\erttapsiriq.dll
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\obj\Debug\net8.0\erttapsiriq.pdb
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\obj\Debug\net8.0\erttapsiriq.genruntimeconfig.cache
+C:\Users\ertrz\Desktop\koduklar\erttapsiriq\erttapsiriq\obj\Debug\net8.0\ref\erttapsiriq.dll
